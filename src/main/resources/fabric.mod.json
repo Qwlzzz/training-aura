@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "training_aura",
+  "version": "${version}",
+  "name": "Training Aura",
+  "description": "Single-player training helper that targets nearby hostile mobs only.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.example.trainingaura.TrainingAuraClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
